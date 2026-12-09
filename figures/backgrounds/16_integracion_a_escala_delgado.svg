@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <title>Mosaico geométrico de formas concéntricas</title>
+  <desc>Fondo marfil con mosaico lateral a escala uniforme del 92 %, alineado al borde derecho.</desc>
+  <defs>
+    <pattern id="pixel-register" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M2 2h6v6H2zM18 18h4v4h-4z" fill="#9685BC" />
+    </pattern>
+    <pattern id="copper-screen" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 6h10v3H0zM16 23h6v3h-6z" fill="#EE9773" />
+    </pattern>
+    <clipPath id="tile">
+      <rect x="1512" y="764" width="204" height="204" />
+    </clipPath>
+    <clipPath id="ventana-violeta">
+      <rect x="1512" y="208" width="408" height="556" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1920" height="1080" fill="#FCFBF8" />
+  <g id="mosaico-lateral" transform="matrix(0.92 0 0 0.92 153.6 43.2)">
+    <g id="copper-register">
+      <path d="M1816 -48h104v256h-208v-72h104z" fill="#AC441D" />
+      <path d="M1816 -48h104v256h-208v-72h104z" fill="url(#copper-screen)" />
+      <rect x="1680" y="176" width="32" height="32" fill="#ED9A7C" />
+    </g>
+    <g id="cuartos-de-circulo" clip-path="url(#ventana-violeta)">
+      <rect x="1512" y="208" width="408" height="556" fill="#5140AE" />
+      <circle cx="1920" cy="208" r="417" fill="#7563C9" />
+      <circle cx="1920" cy="208" r="323" fill="#B5A8EA" />
+      <circle cx="1920" cy="208" r="229" fill="#7563C9" />
+      <circle cx="1920" cy="208" r="135" fill="#5140AE" />
+      <circle cx="1512" cy="764" r="236" fill="#6957BC" />
+      <circle cx="1512" cy="764" r="152" fill="#9F91DA" />
+      <circle cx="1512" cy="764" r="68" fill="#6957BC" />
+    </g>
+    <g id="parallel-lanes">
+      <rect x="1512" y="764" width="204" height="204" fill="#ED9D7D" />
+      <g clip-path="url(#tile)">
+        <path d="M1490 810h56q16 0 30-14l34-34q14-14 32-14h92" fill="none" stroke="#934825" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M1490 830h56q16 0 30-14l34-34q14-14 32-14h92" fill="none" stroke="#934825" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M1490 850h56q16 0 30-14l34-34q14-14 32-14h92" fill="none" stroke="#934825" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M1490 870h56q16 0 30-14l34-34q14-14 32-14h92" fill="none" stroke="#934825" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M1490 890h56q16 0 30-14l34-34q14-14 32-14h92" fill="none" stroke="#934825" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M1490 910h56q16 0 30-14l34-34q14-14 32-14h92" fill="none" stroke="#934825" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+    <g id="pixel-weave">
+      <rect x="1716" y="764" width="204" height="204" fill="#EAA7C5" />
+      <rect x="1782" y="782" width="24" height="24" fill="#396B50" />
+      <rect x="1806" y="782" width="24" height="24" fill="#52865D" />
+      <rect x="1830" y="782" width="24" height="24" fill="#396B50" />
+      <rect x="1758" y="806" width="24" height="24" fill="#396B50" />
+      <rect x="1782" y="806" width="24" height="24" fill="#52865D" />
+      <rect x="1830" y="806" width="24" height="24" fill="#52865D" />
+      <rect x="1854" y="806" width="24" height="24" fill="#396B50" />
+      <rect x="1734" y="830" width="24" height="24" fill="#396B50" />
+      <rect x="1758" y="830" width="24" height="24" fill="#52865D" />
+      <rect x="1854" y="830" width="24" height="24" fill="#52865D" />
+      <rect x="1878" y="830" width="24" height="24" fill="#396B50" />
+      <rect x="1734" y="854" width="24" height="24" fill="#52865D" />
+      <rect x="1806" y="854" width="24" height="24" fill="#396B50" />
+      <rect x="1878" y="854" width="24" height="24" fill="#52865D" />
+      <rect x="1734" y="878" width="24" height="24" fill="#396B50" />
+      <rect x="1758" y="878" width="24" height="24" fill="#52865D" />
+      <rect x="1854" y="878" width="24" height="24" fill="#52865D" />
+      <rect x="1878" y="878" width="24" height="24" fill="#396B50" />
+      <rect x="1758" y="902" width="24" height="24" fill="#396B50" />
+      <rect x="1782" y="902" width="24" height="24" fill="#52865D" />
+      <rect x="1830" y="902" width="24" height="24" fill="#52865D" />
+      <rect x="1854" y="902" width="24" height="24" fill="#396B50" />
+      <rect x="1782" y="926" width="24" height="24" fill="#396B50" />
+      <rect x="1806" y="926" width="24" height="24" fill="#52865D" />
+      <rect x="1830" y="926" width="24" height="24" fill="#396B50" />
+    </g>
+    <g id="lower-register">
+      <path d="M1648 968h272v160h-160v-104h-112z" fill="#E3DBF1" />
+      <path d="M1648 968h272v160h-160v-104h-112z" fill="url(#pixel-register)" />
+    </g>
+  </g>
+</svg>

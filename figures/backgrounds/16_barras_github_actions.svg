@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1218" height="368" viewBox="-14 -4 1218 368">
+  <title>GitHub Actions jobs and CPU minutes</title>
+  <desc>GitHub Actions ran 8.0, 14.0 and 45.4 billion jobs in 2024, 2025 and 2026, respectively. The increase from 2025 to 2026 is about 224 percent. Free CPU minutes on public projects grew from 8.5 to 11.5 billion, a 35 percent increase.</desc>
+  <g id="github-actions-jobs">
+    <text x="0" y="39" text-anchor="start" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="37" font-weight="600" fill="#231D29">GitHub Actions jobs</text>
+    <text x="0" y="77" text-anchor="start" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="400" fill="#595360">Public and private repositories</text>
+    <path d="M0 309.5H562" fill="none" stroke="#BFB7C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="23.5" y="280.27753303964755" width="105" height="28.722466960352424" fill="#B6A6E4" />
+    <text x="76" y="268.27753303964755" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="600" fill="#231D29">8.0B</text>
+    <text x="76" y="346" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="400" fill="#595360">2024</text>
+    <rect x="222.5" y="258.73568281938327" width="105" height="50.26431718061674" fill="#B6A6E4" />
+    <text x="275" y="246.73568281938327" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="600" fill="#231D29">14.0B</text>
+    <text x="275" y="346" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="400" fill="#595360">2025</text>
+    <rect x="421.5" y="146.0" width="105" height="163.0" fill="#5236BC" />
+    <text x="474" y="134.0" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="600" fill="#231D29">45.4B</text>
+    <text x="474" y="346" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="400" fill="#595360">2026</text>
+    <text x="474" y="247" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="600" fill="#FFFFFF">+224%</text>
+    <text x="474" y="278" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="400" fill="#FFFFFF">YoY</text>
+  </g>
+  <g id="github-actions-cpu-minutes">
+    <text x="663" y="39" text-anchor="start" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="37" font-weight="600" fill="#231D29">GitHub Actions CPU minutes</text>
+    <text x="663" y="77" text-anchor="start" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="400" fill="#595360">Free usage in public projects</text>
+    <path d="M663 309.5H1189" fill="none" stroke="#BFB7C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="732.5" y="188.5217391304348" width="147" height="120.4782608695652" fill="#E9B59E" />
+    <text x="806" y="176.5217391304348" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="600" fill="#231D29">8.5B</text>
+    <text x="806" y="346" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="400" fill="#595360">2024</text>
+    <rect x="1006.5" y="146.0" width="147" height="163.0" fill="#AB451E" />
+    <text x="1080" y="134.0" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="600" fill="#231D29">11.5B</text>
+    <text x="1080" y="346" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="400" fill="#595360">2025</text>
+  </g>
+  <text x="1080" y="247" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="32" font-weight="600" fill="#FFFFFF">+35%</text>
+  <text x="1080" y="278" text-anchor="middle" font-family="Mona Sans, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="400" fill="#FFFFFF">YoY</text>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Fondo marfil con el mosaico violeta y coral en la esquina superior derecha">
+  <defs>
+    <clipPath id="violet-panel"><rect x="1584" y="240" width="336" height="528" /></clipPath>
+    <clipPath id="apricot-panel"><rect x="1488" y="768" width="432" height="312" /></clipPath>
+    <pattern id="perforations" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="2.6" fill="#7069B8" />
+    </pattern>
+  </defs>
+  <rect id="paper" width="1920" height="1080" fill="#FBFAF7" />
+  <g id="mosaico-superior" transform="matrix(0 -0.525 0.525 0 1353 1008)"><g id="upper-register">
+    <path d="M1680 0H1920V240H1632V96H1680Z" fill="#DAD5F6" />
+    <rect x="1728" width="192" height="144" fill="url(#perforations)" />
+    <path d="M1632 192h96v48h-96z" fill="#ABA0E5" />
+  </g>
+  <g id="routes">
+    <rect x="1584" y="240" width="336" height="528" fill="#5143BF" />
+    <g clip-path="url(#violet-panel)" fill="none" stroke-linejoin="round">
+      <path d="M1960 266H1894Q1878 266 1866 278L1784 360Q1772 372 1772 390V449Q1772 469 1758 483L1620 621Q1608 633 1590 633H1555" stroke="#7D71D7" stroke-width="3" />
+      <path d="M1960 308H1912Q1896 308 1884 320L1827 377Q1815 389 1815 407V467Q1815 487 1801 501L1646 656Q1631 671 1611 671H1560" stroke="#AB9DF2" stroke-width="18" />
+      <path d="M1960 354H1930Q1916 354 1904 366L1870 400Q1858 412 1858 430V486Q1858 506 1844 520L1674 690Q1659 705 1639 705H1555" stroke="#AB9DF2" stroke-width="18" />
+      <path d="M1960 398H1950Q1936 398 1924 410L1911 423Q1899 435 1899 453V506Q1899 526 1885 540L1704 721Q1689 736 1669 736H1555" stroke="#AB9DF2" stroke-width="18" />
+    </g>
+    <rect x="1536" y="672" width="48" height="96" fill="#B4A9E9" />
+  </g>
+  <g id="lower-register">
+    <rect x="1488" y="768" width="432" height="312" fill="#EF9B83" />
+    <g clip-path="url(#apricot-panel)" fill="none" stroke="#AA4F43" stroke-width="2">
+      <path d="M1716 1096V984a216 216 0 0 1 216-216" />
+      <path d="M1740 1096V984a192 192 0 0 1 192-192" />
+      <path d="M1764 1096V984a168 168 0 0 1 168-168" />
+      <path d="M1788 1096V984a144 144 0 0 1 144-144" />
+      <path d="M1812 1096V984a120 120 0 0 1 120-120" />
+      <path d="M1836 1096V984a96 96 0 0 1 96-96" />
+      <path d="M1860 1096V984a72 72 0 0 1 72-72" />
+    </g>
+    <path d="M1392 960h48v-48h96v168h-144z" fill="#CBC4EF" />
+    <path d="M1536 984h48v-48h48v144h-96z" fill="#4C408F" />
+  </g>
+</g></svg>

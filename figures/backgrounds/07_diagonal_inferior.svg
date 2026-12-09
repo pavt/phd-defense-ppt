@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="Trama diagonal de módulos y líneas con espacio principal arriba a la izquierda." xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img">
+  <rect x="0" y="0" width="1920" height="1080" fill="#FAF8F3" />
+  <g id="bloques-en-diagonal">
+    <path d="M1920 324H1812V432H1704V540H1596V648H1488V756H1380V864H1272V972H1164V1080H1920Z" fill="#E4D8BC" />
+    <path d="M1920 540H1812V648H1704V756H1596V864H1488V972H1380V1080H1920Z" fill="#B76F58" />
+    <path d="M1920 756H1812V864H1704V972H1596V1080H1920Z" fill="#443B55" />
+    <path d="M1488 1080 A108 108 0 0 1 1596 972 V1080Z" fill="#DE997B" />
+    <path d="M1596 972 A108 108 0 0 1 1704 864 V972Z" fill="#DE997B" />
+    <path d="M1704 864 A108 108 0 0 1 1812 756 V864Z" fill="#DE997B" />
+    <path d="M1812 756 A108 108 0 0 1 1920 648 V756Z" fill="#DE997B" />
+    <path d="M1920 648 A108 108 0 0 1 2028 540 V648Z" fill="#DE997B" />
+  </g>
+  <g id="incisiones">
+    <path d="M1282 994 l12 -12" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1282 1016 l34 -34" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1282 1038 l56 -56" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1390 886 l12 -12" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1390 908 l34 -34" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1390 930 l56 -56" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1498 778 l12 -12" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1498 800 l34 -34" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1498 822 l56 -56" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1606 670 l12 -12" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1606 692 l34 -34" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1606 714 l56 -56" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1714 562 l12 -12" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1714 584 l34 -34" fill="none" stroke="#A89273" stroke-width="2.7" />
+    <path d="M1714 606 l56 -56" fill="none" stroke="#A89273" stroke-width="2.7" />
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#FBF9F2"/>
+  <g>
+    <path fill="#634464" d="M0 0H456L384 72H300L228 144H144L72 216H0Z"/>
+    <path fill="#BCACD2" d="M0 0H144L72 72H0zM144 0h156l-72 72h-84l-72 72H0V72h72z"/>
+    <path fill="#8C719A" d="M300 0h84l-72 72h-84zM0 144h72l-72 72z"/>
+    <path fill="#D98879" d="M384 0h72l-72 72h-72zM72 144h72l-72 72H0z"/>
+    <path fill="#4F3755" d="M0 0h72L0 72z"/>
+  </g>
+  <g>
+    <path fill="#705475" d="M1920 756V1080H1320L1404 996H1494L1578 912H1674L1758 828H1848Z"/>
+    <path fill="#4F3755" d="M1920 756v156h-84l-84 84h-90l84-84h-72l84-84h90z"/>
+    <path fill="#B9A6CD" d="M1920 912v168h-180l84-84h12zM1662 996h90l-84 84h-90z"/>
+    <path fill="#957CA5" d="M1404 996h90l-84 84h-90zM1578 912h96l-84 84h-96z"/>
+    <path fill="#D98879" d="M1494 996h96l-84 84h-96zM1836 912h84l-84 84h-84z"/>
+    <path fill="#CFBDDE" d="M1920 996v84h-84z"/>
+  </g>
+</svg>

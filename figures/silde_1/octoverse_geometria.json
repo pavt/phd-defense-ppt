@@ -1,0 +1,817 @@
+{
+  "source_url": "https://blog.github.com/wp-content/uploads/2026/10/Octoverse2026_BlogSpotlight_2.jpg",
+  "reference_size_px": [
+    1920,
+    1080
+  ],
+  "reference_sha256": "68750f73b5917e8bdd8e5fb02214ae511f9d04bb279228c926b39a59eeba216d",
+  "months": [
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09"
+  ],
+  "coordinate_system": "1920 × 1080 reference pixels; origin top left; all coordinates absolute",
+  "interpretation": "Geometría digitalizada en píxeles del JPG de GitHub. El origen está en la esquina superior izquierda. Los centros tienen precisión aproximada de un píxel. Un centro null identifica un punto tapado o sin centro que se pueda medir de forma independiente. Las coordenadas de los vértices de trazado sirven al dibujo y no constituyen observaciones mensuales.",
+  "drawing_notes": "Shapes reconstruct visible source ink. Strokes are editable piecewise linear paths. Discs have observed centers. Filled paths at occlusions preserve visible partial silhouettes. A June 1px annotation rule originally crosses the marks; complete observed left/right disc halves are joined for a clean chart. Omitted centers are not reconstructed. Shapes array uses SVG attribute names in camelCase.",
+  "paint_order_back_to_front": [
+    "Merged PRs",
+    "Actions jobs",
+    "Pushes",
+    "Commits"
+  ],
+  "markers": {
+    "Merged PRs": [
+      {
+        "month": "2025-09",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2025-10",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2025-11",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2025-12",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-01",
+        "visibility": "visible",
+        "center_px": [
+          564.5,
+          955.0
+        ]
+      },
+      {
+        "month": "2026-02",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-03",
+        "visibility": "visible",
+        "center_px": [
+          794.5,
+          914.0
+        ]
+      },
+      {
+        "month": "2026-04",
+        "visibility": "visible",
+        "center_px": [
+          909.5,
+          899.0
+        ]
+      },
+      {
+        "month": "2026-05",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-06",
+        "visibility": "unresolved",
+        "center_px": null
+      },
+      {
+        "month": "2026-07",
+        "visibility": "visible",
+        "center_px": [
+          1254.5,
+          806.0
+        ]
+      },
+      {
+        "month": "2026-08",
+        "visibility": "visible",
+        "center_px": [
+          1369.5,
+          784.5
+        ]
+      },
+      {
+        "month": "2026-09",
+        "visibility": "visible",
+        "center_px": [
+          1484.5,
+          701.0
+        ]
+      }
+    ],
+    "Actions jobs": [
+      {
+        "month": "2025-09",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2025-10",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2025-11",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2025-12",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2026-01",
+        "visibility": "visible",
+        "center_px": [
+          564.5,
+          944.0
+        ]
+      },
+      {
+        "month": "2026-02",
+        "visibility": "unresolved",
+        "center_px": null
+      },
+      {
+        "month": "2026-03",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-04",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-05",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2026-06",
+        "visibility": "partially_visible",
+        "center_px": [
+          1139.5,
+          826.0
+        ]
+      },
+      {
+        "month": "2026-07",
+        "visibility": "visible",
+        "center_px": [
+          1254.5,
+          783.0
+        ]
+      },
+      {
+        "month": "2026-08",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-09",
+        "visibility": "visible",
+        "center_px": [
+          1484.5,
+          621.0
+        ]
+      }
+    ],
+    "Pushes": [
+      {
+        "month": "2025-09",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2025-10",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2025-11",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2025-12",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-01",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-02",
+        "visibility": "visible",
+        "center_px": [
+          679.5,
+          925.0
+        ]
+      },
+      {
+        "month": "2026-03",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-04",
+        "visibility": "hidden_or_not_visually_identifiable",
+        "center_px": null
+      },
+      {
+        "month": "2026-05",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-06",
+        "visibility": "partially_visible",
+        "center_px": [
+          1139.5,
+          845.5
+        ]
+      },
+      {
+        "month": "2026-07",
+        "visibility": "visible",
+        "center_px": [
+          1254.5,
+          818.0
+        ]
+      },
+      {
+        "month": "2026-08",
+        "visibility": "visible",
+        "center_px": [
+          1369.5,
+          726.0
+        ]
+      },
+      {
+        "month": "2026-09",
+        "visibility": "visible",
+        "center_px": [
+          1484.5,
+          652.0
+        ]
+      }
+    ],
+    "Commits": [
+      {
+        "month": "2025-09",
+        "visibility": "visible",
+        "center_px": [
+          104.5,
+          961.0
+        ]
+      },
+      {
+        "month": "2025-10",
+        "visibility": "visible",
+        "center_px": [
+          219.5,
+          953.0
+        ]
+      },
+      {
+        "month": "2025-11",
+        "visibility": "visible",
+        "center_px": [
+          334.5,
+          953.0
+        ]
+      },
+      {
+        "month": "2025-12",
+        "visibility": "visible",
+        "center_px": [
+          449.5,
+          955.0
+        ]
+      },
+      {
+        "month": "2026-01",
+        "visibility": "partially_visible",
+        "center_px": null
+      },
+      {
+        "month": "2026-02",
+        "visibility": "visible",
+        "center_px": [
+          679.5,
+          914.0
+        ]
+      },
+      {
+        "month": "2026-03",
+        "visibility": "visible",
+        "center_px": [
+          794.5,
+          897.0
+        ]
+      },
+      {
+        "month": "2026-04",
+        "visibility": "visible",
+        "center_px": [
+          909.5,
+          880.0
+        ]
+      },
+      {
+        "month": "2026-05",
+        "visibility": "visible",
+        "center_px": [
+          1024.5,
+          863.0
+        ]
+      },
+      {
+        "month": "2026-06",
+        "visibility": "partially_visible",
+        "center_px": [
+          1139.5,
+          836.0
+        ]
+      },
+      {
+        "month": "2026-07",
+        "visibility": "visible",
+        "center_px": [
+          1254.5,
+          763.0
+        ]
+      },
+      {
+        "month": "2026-08",
+        "visibility": "visible",
+        "center_px": [
+          1369.5,
+          641.0
+        ]
+      },
+      {
+        "month": "2026-09",
+        "visibility": "visible",
+        "center_px": [
+          1484.5,
+          516.0
+        ]
+      }
+    ]
+  },
+  "series": {
+    "Merged PRs": [
+      {
+        "name": "Merged PRs • Visible line 1",
+        "type": "path",
+        "d": "M219,957.8 L334.5,961.2 L449.5,965 L564.5,955.2 L679.5,931.3 L794.5,914.2 L909.5,898.7 L1024.5,877",
+        "fill": "none",
+        "stroke": "#AE85FF",
+        "strokeWidth": 5.0,
+        "strokeLinejoin": "round",
+        "strokeLinecap": "butt",
+        "evidence": "Centerline fit to visible portions. Joins are graphical and are not data values."
+      },
+      {
+        "name": "Merged PRs • Visible line 2",
+        "type": "path",
+        "d": "M1152,837.65 L1254.5,806.95 L1369.5,784.5 L1484.5,699.2",
+        "fill": "none",
+        "stroke": "#AE85FF",
+        "strokeWidth": 5.0,
+        "strokeLinejoin": "round",
+        "strokeLinecap": "butt",
+        "evidence": "Centerline fit to visible portions. Joins are graphical and are not data values."
+      },
+      {
+        "name": "Merged PRs • Visible occlusion edges 99–220",
+        "type": "path",
+        "d": "M120,962 171,960 171,959 187,959 187,958 204,958 204,957 221,958 221,963 217,963 217,962 215,962 215,960 171,961 171,962 138,962 138,963 120,963Z",
+        "fill": "#AE85FF",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Merged PRs • Visible occlusion edges 1023–1153",
+        "type": "path",
+        "d": "M1023,875 1027,875 1030,872 1034,872 1036,870 1040,870 1040,869 1044,869 1044,868 1048,868 1048,867 1062,865 1062,864 1075,862 1075,861 1079,861 1079,860 1084,860 1084,859 1088,859 1088,858 1093,858 1093,859 1087,860 1087,861 1083,861 1083,862 1077,863 1077,864 1074,864 1074,865 1070,865 1070,866 1064,867 1064,868 1061,868 1061,869 1057,869 1057,870 1051,871 1051,872 1048,872 1048,873 1044,873 1044,874 1038,875 1038,876 1031,877 1029,879 1029,881 1027,881 1027,882 1023,882Z M1093,858 1093,857 1097,857 1097,858Z M1097,857 1097,856 1100,856 1100,857Z M1101,855 1103,855 1103,856 1101,856Z M1112,847 1114,847 1114,848 1112,848Z M1116,846 1119,846 1119,847 1116,847Z M1119,846 1119,845 1125,844 1125,843 1129,843 1129,842 1135,841 1135,843 1132,843 1132,844Z M1135,841 1135,840 1138,840 1138,841Z M1142,840 1144,840 1145,837 1154,835 1154,839 1145,840 1145,841 1142,841Z",
+        "fill": "#AE85FF",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Merged PRs • Oct visible marker edge",
+        "type": "path",
+        "d": "M214,957 221,958 222,956 223,957 225,956 225,960 223,960 221,963 217,963 217,962 215,962Z",
+        "fill": "#AE85FF",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Merged PRs • Nov visible marker edge",
+        "type": "path",
+        "d": "M329,958 330,957 332,957 332,958 338,957 340,959 340,964 336,964 336,965 329,964Z",
+        "fill": "#AE85FF",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Merged PRs • Dec visible marker edge",
+        "type": "path",
+        "d": "M444,962 445,962 445,960 453,960 453,962 455,962 455,967 452,967 451,969 447,969 447,968 444,967Z",
+        "fill": "#AE85FF",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Merged PRs • Jan 2026 marker",
+        "type": "circle",
+        "cx": 564.5,
+        "cy": 955.0,
+        "r": 4.9,
+        "fill": "#AE85FF"
+      },
+      {
+        "name": "Merged PRs • Feb visible marker edge",
+        "type": "path",
+        "d": "M674,930 675,929 681,930 682,928 685,928 685,933 681,937 677,937 676,935 674,935Z",
+        "fill": "#AE85FF",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Merged PRs • Mar marker",
+        "type": "circle",
+        "cx": 794.5,
+        "cy": 914.0,
+        "r": 4.9,
+        "fill": "#AE85FF"
+      },
+      {
+        "name": "Merged PRs • Apr marker",
+        "type": "circle",
+        "cx": 909.5,
+        "cy": 899.0,
+        "r": 4.9,
+        "fill": "#AE85FF"
+      },
+      {
+        "name": "Merged PRs • May visible marker edge",
+        "type": "path",
+        "d": "M1019,875 1021,875 1021,874 1027,875 1028,873 1030,873 1030,879 1027,882 1023,882 1021,880 1019,881Z",
+        "fill": "#AE85FF",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Merged PRs • Jul marker",
+        "type": "circle",
+        "cx": 1254.5,
+        "cy": 806.0,
+        "r": 4.9,
+        "fill": "#AE85FF"
+      },
+      {
+        "name": "Merged PRs • Aug marker",
+        "type": "circle",
+        "cx": 1369.5,
+        "cy": 784.5,
+        "r": 4.9,
+        "fill": "#AE85FF"
+      },
+      {
+        "name": "Merged PRs • Sep marker",
+        "type": "circle",
+        "cx": 1484.5,
+        "cy": 701.0,
+        "r": 4.9,
+        "fill": "#AE85FF"
+      }
+    ],
+    "Actions jobs": [
+      {
+        "name": "Actions jobs • Visible line 1",
+        "type": "path",
+        "d": "M455.5,955.5 L564.5,943.3 L621,931",
+        "fill": "none",
+        "stroke": "#8CF2A6",
+        "strokeWidth": 4.85,
+        "strokeLinejoin": "round",
+        "strokeLinecap": "butt",
+        "evidence": "Centerline fit to visible portions. Joins are graphical and are not data values."
+      },
+      {
+        "name": "Actions jobs • Visible line 2",
+        "type": "path",
+        "d": "M725.5,905.5 L794.5,891.1 L909.5,876.6 L968,868.9",
+        "fill": "none",
+        "stroke": "#8CF2A6",
+        "strokeWidth": 4.85,
+        "strokeLinejoin": "round",
+        "strokeLinecap": "butt",
+        "evidence": "Centerline fit to visible portions. Joins are graphical and are not data values."
+      },
+      {
+        "name": "Actions jobs • Visible line 3",
+        "type": "path",
+        "d": "M1060,851.5 L1139.5,826.3 L1254.5,784.2 L1369.5,718.9 L1484.5,621.4",
+        "fill": "none",
+        "stroke": "#8CF2A6",
+        "strokeWidth": 4.85,
+        "strokeLinejoin": "round",
+        "strokeLinecap": "butt",
+        "evidence": "Centerline fit to visible portions. Joins are graphical and are not data values."
+      },
+      {
+        "name": "Actions jobs • Visible occlusion edges 450–458",
+        "type": "path",
+        "d": "M457,956 459,956 459,957 457,957Z",
+        "fill": "#8CF2A6",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Actions jobs • Visible occlusion edges 619–727",
+        "type": "path",
+        "d": "M619,930 632,930 632,931 619,933Z M633,929 636,929 636,930 633,930Z M647,923 649,923 649,924 647,924Z M651,922 658,922 658,921 664,921 664,920 670,920 670,919 681,919 683,917 689,917 689,918 682,919 682,920 668,922 668,923 651,923Z M689,917 689,916 694,916 694,917Z M711,907 714,907 714,908 711,908Z M715,906 728,904 727,906 721,906 721,907 715,907Z",
+        "fill": "#8CF2A6",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Actions jobs • Visible occlusion edges 966–1061",
+        "type": "path",
+        "d": "M966,868 987,866 987,865 995,865 995,866 988,866 988,867 967,869 967,870 966,870Z M995,865 995,864 1001,864 1001,865Z M1004,863 1008,863 1008,864 1004,864Z M1029,859 1031,859 1031,860 1029,860Z M1032,858 1035,858 1035,859 1032,859Z M1035,858 1035,857 1041,856 1041,855 1044,855 1044,854 1048,854 1048,853 1051,853 1051,852 1054,852 1054,851 1062,849 1062,852 1060,852 1060,853 1056,853 1056,854 1052,854 1052,855 1047,855 1047,856 1043,856 1043,857Z",
+        "fill": "#8CF2A6",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Actions jobs • Jan 2026 marker",
+        "type": "circle",
+        "cx": 564.5,
+        "cy": 944.0,
+        "r": 4.9,
+        "fill": "#8CF2A6"
+      },
+      {
+        "name": "Actions jobs • Mar visible marker edge",
+        "type": "path",
+        "d": "M789,889 793,885 797,885 800,888 800,893 793,892 793,893 791,893 789,895Z",
+        "fill": "#8CF2A6",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Actions jobs • Apr visible marker edge",
+        "type": "path",
+        "d": "M904,875 906,875 908,872 912,872 913,874 915,874 915,877 913,877 912,875 908,875 904,879Z",
+        "fill": "#8CF2A6",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Actions jobs • Jun marker",
+        "type": "circle",
+        "cx": 1139.5,
+        "cy": 826.0,
+        "r": 4.9,
+        "fill": "#8CF2A6"
+      },
+      {
+        "name": "Actions jobs • Jul marker",
+        "type": "circle",
+        "cx": 1254.5,
+        "cy": 783.0,
+        "r": 4.9,
+        "fill": "#8CF2A6"
+      },
+      {
+        "name": "Actions jobs • Aug visible marker edge",
+        "type": "path",
+        "d": "M1364,719 1365,719 1365,716 1368,713 1373,713 1375,711 1375,720 1374,721 1368,721 1364,725Z",
+        "fill": "#8CF2A6",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Actions jobs • Sep marker",
+        "type": "circle",
+        "cx": 1484.5,
+        "cy": 621.0,
+        "r": 4.9,
+        "fill": "#8CF2A6"
+      }
+    ],
+    "Pushes": [
+      {
+        "name": "Pushes • Visible line 1",
+        "type": "path",
+        "d": "M620,928.5 L679.5,924.2 L794.5,902.4 L909.5,883.6 L1024.5,870.3 L1139.5,844.4 L1254.5,818.1 L1369.5,726.1 L1484.5,652.5",
+        "fill": "none",
+        "stroke": "#0527FB",
+        "strokeWidth": 4.85,
+        "strokeLinejoin": "round",
+        "strokeLinecap": "butt",
+        "evidence": "Centerline fit to visible portions. Joins are graphical and are not data values."
+      },
+      {
+        "name": "Pushes • Visible occlusion edges 99–621",
+        "type": "path",
+        "d": "M110,962 120,962 120,963 110,963Z M122,961 153,960 153,961 137,961 137,962 122,962Z M153,960 153,959 169,959 169,958 215,956 215,957 204,957 204,958Z M226,955 228,955 228,957 226,957Z M232,955 256,955 256,956 232,956Z M257,955 260,955 260,956 257,956Z M261,955 264,955 264,956 261,956Z M266,955 268,955 268,956 266,956Z M269,955 272,955 272,956 269,956Z M284,955 289,955 289,956 284,956Z M294,955 296,955 296,956 294,956Z M297,955 299,955 299,956 297,956Z M313,955 317,955 317,956 313,956Z M320,955 322,955 322,956 320,956Z M380,951 429,951 429,950 445,950 447,948 456,949 456,948 461,948 461,947 467,947 467,946 472,946 472,945 482,944 482,943 488,943 488,942 493,942 493,941 503,940 503,939 509,939 509,938 514,938 514,937 524,936 524,935 530,935 530,934 540,933 540,932 545,932 545,931 556,930 556,929 559,929 560,926 562,926 562,925 566,925 566,926 568,926 568,928 585,927 585,928 581,928 581,929 574,929 574,930 568,930 568,931 556,932 556,933 540,935 540,936 535,936 535,937 525,938 525,939 519,939 519,940 514,940 514,941 504,942 504,943 498,943 498,944 493,944 493,945 483,946 483,947 477,947 477,948 467,949 467,950 461,950 461,951 456,951 456,952 452,952 451,950 447,950 445,953 380,952Z M600,930 606,930 606,929 613,929 613,928 622,927 622,930 615,930 615,931 600,931Z",
+        "fill": "#0527FB",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Pushes • Feb marker",
+        "type": "circle",
+        "cx": 679.5,
+        "cy": 925.0,
+        "r": 4.9,
+        "fill": "#0527FB"
+      },
+      {
+        "name": "Pushes • Mar visible marker edge",
+        "type": "path",
+        "d": "M789,901 797,902 800,899 800,904 797,907 789,906Z",
+        "fill": "#0527FB",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Pushes • May visible marker edge",
+        "type": "path",
+        "d": "M1019,869 1021,867 1023,867 1023,868 1030,867 1030,872 1027,875 1019,874Z",
+        "fill": "#0527FB",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Pushes • Jun marker",
+        "type": "circle",
+        "cx": 1139.5,
+        "cy": 845.5,
+        "r": 4.9,
+        "fill": "#0527FB"
+      },
+      {
+        "name": "Pushes • Jul marker",
+        "type": "circle",
+        "cx": 1254.5,
+        "cy": 818.0,
+        "r": 4.9,
+        "fill": "#0527FB"
+      },
+      {
+        "name": "Pushes • Aug marker",
+        "type": "circle",
+        "cx": 1369.5,
+        "cy": 726.0,
+        "r": 4.9,
+        "fill": "#0527FB"
+      },
+      {
+        "name": "Pushes • Sep marker",
+        "type": "circle",
+        "cx": 1484.5,
+        "cy": 652.0,
+        "r": 4.9,
+        "fill": "#0527FB"
+      }
+    ],
+    "Commits": [
+      {
+        "name": "Commits • Visible line 1",
+        "type": "path",
+        "d": "M104.5,960.1 L219.5,953 L334.5,953.2 L449.5,955.5 L564.5,933.5 L679.5,915.5 L794.5,897.5 L909.5,880.5 L1024.5,863.6 L1139.5,835.5 L1254.5,763.5 L1369.5,642.9 L1484.5,516",
+        "fill": "none",
+        "stroke": "#FF9900",
+        "strokeWidth": 5.0,
+        "strokeLinejoin": "round",
+        "strokeLinecap": "butt",
+        "evidence": "Centerline fit to visible portions. Joins are graphical and are not data values."
+      },
+      {
+        "name": "Commits • Sep 2025 marker",
+        "type": "circle",
+        "cx": 104.5,
+        "cy": 961.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Oct marker",
+        "type": "circle",
+        "cx": 219.5,
+        "cy": 953.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Nov marker",
+        "type": "circle",
+        "cx": 334.5,
+        "cy": 953.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Dec marker",
+        "type": "circle",
+        "cx": 449.5,
+        "cy": 955.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Jan 2026 visible marker edge",
+        "type": "path",
+        "d": "M559,932 570,930 570,935 568,936 568,938 562,939 561,937 559,937Z",
+        "fill": "#FF9900",
+        "fillRule": "evenodd"
+      },
+      {
+        "name": "Commits • Feb marker",
+        "type": "circle",
+        "cx": 679.5,
+        "cy": 914.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Mar marker",
+        "type": "circle",
+        "cx": 794.5,
+        "cy": 897.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Apr marker",
+        "type": "circle",
+        "cx": 909.5,
+        "cy": 880.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • May marker",
+        "type": "circle",
+        "cx": 1024.5,
+        "cy": 863.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Jun marker",
+        "type": "circle",
+        "cx": 1139.5,
+        "cy": 836.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Jul marker",
+        "type": "circle",
+        "cx": 1254.5,
+        "cy": 763.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Aug marker",
+        "type": "circle",
+        "cx": 1369.5,
+        "cy": 641.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      },
+      {
+        "name": "Commits • Sep marker",
+        "type": "circle",
+        "cx": 1484.5,
+        "cy": 516.0,
+        "r": 4.9,
+        "fill": "#FF9900"
+      }
+    ]
+  },
+  "export_transform": {
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "scale": 1.13,
+    "translation_px": [
+      1.2,
+      -237.44
+    ],
+    "svg_transform": "matrix(1.13 0 0 1.13 1.2 -237.44)"
+  }
+}

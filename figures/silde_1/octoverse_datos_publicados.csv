@@ -1,0 +1,9 @@
+mes,serie,multiplicador,precision,fuente
+2025-09,Commits,1,base exacta por definición,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+2025-09,Actions jobs,1,base exacta por definición,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+2025-09,Pushes,1,base exacta por definición,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+2025-09,Merged PRs,1,base exacta por definición,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+2026-09,Commits,6,multiplicador publicado,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+2026-09,Actions jobs,4.8,aproximado según GitHub,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+2026-09,Pushes,4.5,aproximado según GitHub,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+2026-09,Merged PRs,3.9,aproximado según GitHub,https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/

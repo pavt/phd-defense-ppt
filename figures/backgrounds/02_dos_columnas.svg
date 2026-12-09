@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="Dos campos para texto, uno violeta oscuro y otro marfil, unidos por un pliegue modular." xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img">
+  <rect x="0" y="0" width="1920" height="1080" fill="#FBFAF6" />
+  <rect x="0" y="0" width="764" height="1080" fill="#352D55" />
+  <g id="pliegue">
+    <rect x="748" y="0" width="16" height="1080" fill="#473D6E" />
+    <rect x="764" y="0" width="12" height="1080" fill="#D8CFEB" />
+    <path d="M684 0H828V44H780V88H732V132H684Z" fill="#A89BD6" />
+    <path d="M732 0H828V44H780V88H732Z" fill="#D4C7EE" />
+  </g>
+  <g id="encuadernacion">
+    <rect x="620" y="912" width="144" height="168" fill="#53477F" />
+    <rect x="764" y="936" width="144" height="144" fill="#E4AC88" />
+    <g clip-path="url(#corte)">
+      <path d="M650 1090V1020 Q650 972 698 972 H926" fill="none" stroke="#F8E3C7" stroke-width="4" transform="translate(0 0)" />
+      <path d="M670 1090V1020 Q670 972 718 972 H926" fill="none" stroke="#F8E3C7" stroke-width="4" transform="translate(0 15)" />
+      <path d="M690 1090V1020 Q690 972 738 972 H926" fill="none" stroke="#F8E3C7" stroke-width="4" transform="translate(0 30)" />
+      <path d="M710 1090V1020 Q710 972 758 972 H926" fill="none" stroke="#F8E3C7" stroke-width="4" transform="translate(0 45)" />
+      <path d="M730 1090V1020 Q730 972 778 972 H926" fill="none" stroke="#F8E3C7" stroke-width="4" transform="translate(0 60)" />
+    </g>
+    <rect x="908" y="1032" width="48" height="48" fill="#C77557" />
+  </g>
+  <defs>
+    <clipPath id="corte">
+      <rect x="620" y="912" width="288" height="168" fill="white" />
+    </clipPath>
+  </defs>
+</svg>

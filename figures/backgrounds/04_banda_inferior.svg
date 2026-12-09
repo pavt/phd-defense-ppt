@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <clipPath id="band">
+      <path d="M0 1008H432V972H864V936H1248V864H1536V810H1920V1080H0Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1920" height="1080" fill="#FBF9F2"/>
+  <g clip-path="url(#band)">
+    <rect x="0" y="810" width="1920" height="270" fill="#194B3B"/>
+    <path fill="#306956" d="M0 1008h432v72H0zM864 936h384v144H864zM1536 810h384v270h-384z"/>
+    <path fill="#255943" d="M432 972h432v108H432zM1248 864h288v216h-288z"/>
+    <g fill="#86C9A5">
+      <path d="M-36 1080l72-72h72l-72 72zM108 1080l72-72h72l-72 72z"/>
+      <path d="M432 1080l108-108h108l-108 108zM648 1080l108-108h108l-108 108z"/>
+      <path d="M864 1080l144-144h144l-144 144z"/>
+      <path d="M1248 1080l216-216h72v72l-144 144z"/>
+      <path d="M1536 1080l270-270h114v30l-240 240z"/>
+    </g>
+    <g fill="#4D9272">
+      <path d="M252 1080l72-72h108l-72 72z"/>
+      <path d="M1008 1080l144-144h96v48l-96 96z"/>
+      <path d="M1392 1080l144-144v144z"/>
+      <path d="M1680 1080l240-240v144l-96 96z"/>
+    </g>
+    <g fill="#E79755">
+      <path d="M360 1080l72-72v72z"/>
+      <path d="M1248 864h108l-108 108z"/>
+      <path d="M1536 810h114l-114 114z"/>
+    </g>
+    <path fill="#EBD7AB" d="M1806 810h42l-270 270h-42z"/>
+  </g>
+</svg>

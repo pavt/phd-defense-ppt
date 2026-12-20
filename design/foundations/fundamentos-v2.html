@@ -1,0 +1,183 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fundamentos · Diseño y guion de defensa</title>
+<style>
+:root{--ink:#1c1329;--blue:#252e9d;--vio:#5837e9;--light:#efedfc;--slate:#554d65;--paper:#fcfbf8;--line:#d9d7dd;--green:#126c48;--peach:#ae4929;--dark:#1b1128}
+*{box-sizing:border-box}
+html{background:#f4f3f0;color:var(--ink);scroll-padding-top:75px}
+body{font:17px/1.48 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0}
+a{color:var(--blue);text-underline-offset:.16em}
+a:hover{color:var(--vio)}
+h1,h2,h3,p{margin:0}
+header{position:sticky;top:0;z-index:3;background:var(--dark);color:white}
+nav,main{width:calc(100% - 7vw);max-width:1820px;margin:auto}
+nav{display:flex;align-items:center;gap:1.5vw;min-height:56px}
+nav strong{margin-right:auto;font-size:17px;letter-spacing:-.01em}
+nav a{color:#e4dfff;font-size:15px;font-weight:500;text-decoration:none;padding:9px 4px}
+nav a:hover,nav a:focus{color:#8ef7a8}
+nav button{font:inherit;font-size:14px;color:white;background:transparent;padding:6px 11px;border:1px solid #817995;border-radius:5px;cursor:pointer}
+nav button[aria-pressed=true]{background:#efedfc;color:var(--ink)}
+.intro{padding:clamp(24px,3vw,48px) 0 1vw}
+h1{font-size:clamp(30px,3.15vw,62px);letter-spacing:-.043em;line-height:1.12}
+.intro p{margin-top:10px;color:var(--slate);max-width:66ch;font-size:clamp(16px,1.25vw,22px)}
+article{padding:2.35vw 0 2.9vw;display:grid;grid-template-columns:minmax(0,2.05fr) minmax(315px,1fr);gap:3.15vw;align-items:start}
+article+article{border-top:1px solid #cecbd4}
+.preview{container-type:inline-size;box-shadow:0 0 0 1px #190f2c10,0 7px 20px #190f2c09}
+.page{aspect-ratio:16/9;width:100%;background:white;font-size:2.16cqw;letter-spacing:-.018em;line-height:1.3;position:relative}
+.page>div:first-child{height:100%}
+.page h2{font-size:3.95cqw;line-height:1.06;letter-spacing:-.045em}
+.page h3{font-size:2.7cqw;line-height:1.16;letter-spacing:-.03em}
+.page code{font:500 .92em/1.25 "SFMono-Regular",Menlo,monospace;letter-spacing:-.03em}
+.page strong{font-weight:700}
+.page footer{position:absolute;bottom:1.45cqw;left:4.55cqw;right:3.3cqw;display:flex;justify-content:space-between;font-size:1.25cqw;color:#635c71;letter-spacing:0}
+.page footer b{color:var(--ink)}
+#p7 footer b{color:white}
+.cover{background:#242d9d;color:white;display:flex;flex-direction:column;justify-content:space-between;padding:4cqw 4.6cqw 5.45cqw}
+.badge{border-radius:50%;background:white;color:#242d9d;font-size:10.6cqw;display:grid;place-items:center;width:16.4cqw;height:16.4cqw;line-height:1}
+.cover h2{font-size:7.45cqw;letter-spacing:-.04em}
+.cover p{font-size:4.35cqw;color:#d5d7ff;letter-spacing:-.036em;font-weight:500;line-height:1.15;margin-top:.45cqw}
+.pair{display:grid;grid-template-columns:.92fr 1.08fr;height:53%;color:white}
+.pair>div{padding:4.5cqw 4.6cqw;display:flex;flex-direction:column;justify-content:center;background:var(--dark)}
+.pair>div:first-child{background:var(--light);color:var(--ink)}
+.pair h3{color:#98efae;font-size:2.14cqw;margin-bottom:1.65cqw;font-weight:500}
+.pair>div:first-child h3{color:#5034b1}
+.pair p{font-size:3.35cqw;font-weight:600;line-height:1.08;letter-spacing:-.035em;min-height:10.86cqw}
+.low{display:grid;grid-template-columns:39% 1fr;gap:3.2cqw;padding:4cqw 4.6cqw 3.7cqw}
+.low p+p,.question p+p{margin-top:1.22cqw}
+.low p{font-size:2.06cqw;line-height:1.29}
+.low strong,.question strong{color:var(--blue)}
+.tool{display:grid;grid-template-columns:42% 1fr}
+.toolname{background:var(--light);padding:0 3.5cqw 2.8cqw 4.55cqw;display:flex;justify-content:center;flex-direction:column}
+.toolname h2{color:var(--blue);font-size:7.8cqw}
+.toolname p{font-size:2.91cqw;line-height:1.15;letter-spacing:-.04em;font-weight:500;margin-top:1.25cqw}
+.parts{display:flex;flex-direction:column;justify-content:center;padding:0 4.5cqw 1.1cqw}
+.parts>div{padding:2.35cqw 0}
+.parts>div+div,.examples>div+div{border-top:1px solid var(--line)}
+.parts p{font-size:2.10cqw;margin-top:.55cqw;color:var(--slate)}
+.model{padding:4.05cqw 4.6cqw}
+.model h2{font-size:4.21cqw}
+.meta{font-size:1.92cqw;margin-top:.76cqw;font-weight:500;letter-spacing:-.02em}
+.meta span{opacity:.55;margin:0 .33cqw}
+.model .meta{color:var(--slate)}
+.model table{width:100%;border-collapse:collapse;margin-top:2.05cqw;text-align:left;font-size:2.00cqw;line-height:1.16}
+.model thead th{height:4.3cqw;font-size:1.78cqw;color:var(--slate);background:white;border:0;font-weight:500}
+.model th,.model td{height:8.45cqw;padding:0 1.65cqw;border-bottom:.55cqw solid white}
+.model th{background:#edeafc;color:#382385;width:21%;font-size:2.36cqw;letter-spacing:-.018em}
+.model td{background:#f7f6fc;width:42%}
+.model td:last-child{font-weight:500;width:37%}
+.model tbody th{background:var(--light);color:var(--blue);font-size:2.12cqw}
+.model tbody td{font-weight:400}
+.model tr:last-child code{color:#261d87;font-weight:bold}
+.codearea{background:var(--dark);color:white;height:54%;padding:3.5cqw 4.6cqw}
+.codearea .meta{margin:0;color:#ddd9f5}
+.compare{display:grid;grid-template-columns:1fr 1fr;margin-top:3.15cqw}
+.compare>div+div{border-left:1px solid #786d8f;padding-left:4cqw}
+.time{font-size:2.2cqw;font-weight:500;color:#93f1ac;font-variant-numeric:tabular-nums}
+.compare p{font-size:2.3cqw;margin:1.5cqw 0 1.1cqw;color:#f4f2fc}
+.compare code{font-size:3.25cqw;font-weight:600}
+mark{color:#ffac8c;background:none}
+.case .low{padding-top:3.85cqw}
+.scale{display:grid;grid-template-columns:54% 46%}
+.question{padding:0 4.55cqw 2.2cqw;display:flex;flex-direction:column;justify-content:center}
+.question h2{font-size:3.87cqw;margin-bottom:3.25cqw}
+.question p{font-size:2.32cqw}
+.question p+p{margin-top:1.55cqw}
+.examples{background:#efedfc;display:flex;flex-direction:column;justify-content:center;padding:0 4.2cqw 1.65cqw}
+.examples h3{font-size:3.04cqw;color:var(--blue)}
+.examples>div{padding:3.3cqw 0}
+.examples>div+div{border-color:#c2bbdf}
+.examples code{display:block;color:var(--slate);font-size:1.76cqw;margin-top:.45cqw}
+.examples p{font-size:2.28cqw;margin-top:1.3cqw}
+aside h2{font-size:clamp(22px,1.75vw,32px);font-weight:600;letter-spacing:-.032em;line-height:1.15;margin:0 0 1.1em}
+aside h2 small{font-size:.77em;font-weight:500;color:var(--blue);margin-right:.55em}
+aside p{font-size:clamp(16px,1.19vw,21px);letter-spacing:-.008em;line-height:1.47;margin:.7em 0}
+aside p:last-of-type{margin-bottom:0}
+.fuente,.compose{font-size:clamp(14px,1vw,17px);color:var(--slate);line-height:1.45}
+.fuente{margin-top:1.3em;border-top:1px solid #d7d3de;padding-top:.85em}
+.fuente a{font-weight:500;white-space:nowrap}
+.compose{margin-top:1.1em;max-width:87ch}
+.compose b{color:var(--ink);margin-right:.45em}
+#p12 aside p:last-of-type{font-weight:500;color:var(--blue)}
+body.reading article{display:block;max-width:720px;margin:auto;padding:32px 0}
+body.reading .layout,body.reading .fuente{display:none}
+body.reading .intro{max-width:720px;margin:auto}
+body.reading aside p{font:21px/1.55 Georgia,serif}
+@media(max-width:1020px){article{grid-template-columns:1fr;gap:24px;padding:28px 0}aside{max-width:74ch}aside h2{margin-bottom:15px}nav{gap:1vw}}
+@media(max-width:650px){nav strong{display:none}nav{justify-content:space-between;gap:0}nav a{font-size:14px}nav button{font-size:13px;padding:5px 7px}.intro{padding-top:28px}body.reading aside p{font-size:19px}}
+@media print{header,.intro{display:none}html{background:white}main{width:100%}article{display:block;break-before:page;border:0!important;padding:0}article:first-of-type{break-before:auto}.layout{max-width:100%}aside{padding-top:18px}aside h2{font-size:19px;margin-bottom:8px}aside p{font-size:15px}.preview{box-shadow:none}.page{-webkit-print-color-adjust:exact;print-color-adjust:exact}.compose,.fuente{font-size:12px}}
+</style></head><body><header><nav aria-label="Láminas"><strong>Sección 1 · Fundamentos</strong><a href="#p7" aria-label="Lámina 7, Pregunta de investigación">07</a><a href="#p8" aria-label="Lámina 8, Necesidad de investigación">08</a><a href="#p9" aria-label="Lámina 9, Instrumento de investigación">09</a><a href="#p10" aria-label="Lámina 10, De las prácticas a la evidencia">10</a><a href="#p11" aria-label="Lámina 11, Interpretación de la evidencia">11</a><a href="#p12" aria-label="Lámina 12, Comparación entre proyectos">12</a><button id="read" type="button" aria-pressed="false">Solo guion</button></nav></header>
+<main><div class="intro"><h1>Cómo estudiar las prácticas de integración continua</h1><p>¿Qué evidencia necesitamos para entender cómo trabajan los equipos, qué dificultades encuentran y cómo podemos apoyarlos?</p></div><article id="p7"><div class="layout"><div class="preview"><div class="page" lang="en"><div class="cover">
+  <b class="badge">1</b>
+  <div><h2>The Foundation</h2><p>Studying Continuous Integration Practices</p></div>
+</div>
+    <footer><span></span><b>7</b></footer></div></div>
+    <p class="compose"><b>Composición</b> El número 1 abre la sección. El título identifica las prácticas de integración continua como objeto de estudio. La pregunta se formula en voz alta.</p></div>
+    <aside><h2><small>07</small>Pregunta de investigación</h2><p>¿Cómo podemos estudiar las prácticas de integración continua tal como las llevan a cabo los equipos en sus proyectos?</p><p>En la introducción vimos por qué importa integrar los cambios con frecuencia y detectar problemas cuanto antes. Ahora me interesa el trabajo que hace posible esa respuesta. Al incorporar un cambio, ¿qué decide verificar el equipo? Si algo falla, ¿de qué información dispone para explicarlo? ¿Cómo decide qué componentes externos utilizar para realizar esas verificaciones?</p><p>Para poder apoyar a quienes toman esas decisiones, primero necesitamos entender cómo trabajan y qué dificultades encuentran.</p><div class="fuente">Tesis, capítulo 1, problema de investigación y objetivos. Capítulo 3, p. 53, pregunta central. </div></aside></article><article id="p8"><div class="layout"><div class="preview"><div class="page" lang="en"><div class="problem">
+  <div class="pair">
+    <div><h3>Adoption</h3><p>Does the project use continuous integration?</p></div>
+    <div><h3>Practice</h3><p>How do developers verify changes and act on the results?</p></div>
+  </div>
+  <div class="low">
+    <h2>Why Study<br>CI Practices?</h2>
+    <div><p>Two teams can both use CI and still give developers very different feedback on the same kind of change.</p>
+    <p>To support developers, we need to understand <strong>how they work</strong> and <strong>where they encounter difficulties</strong>.</p></div>
+  </div>
+</div>
+    <footer><span></span><b>8</b></footer></div></div>
+    <p class="compose"><b>Composición</b> Dos preguntas en paralelo distinguen la adopción de la práctica cotidiana. Abajo aparece el motivo para investigarla. Los detalles de las herramientas se reservan para la siguiente lámina.</p></div>
+    <aside><h2><small>08</small>Necesidad de investigación</h2><p>Imaginemos que dos equipos nos dicen que practican integración continua. Ambos integran código varias veces al día. El primero ejecuta las pruebas de compatibilidad con cada cambio. El segundo las ejecuta por la noche, cuando ya se acumularon varias modificaciones. Si una de esas pruebas falla, ¿cuántos cambios tendrá que investigar cada equipo?</p><p>Ambos respondieron lo mismo sobre la adopción de la integración continua. Sin embargo, la frecuencia de esas pruebas cambia el trabajo que supone localizar el problema. Para diseñar una ayuda útil, necesitamos saber cuándo verifican los cambios, qué verifican y cómo usan los resultados.</p><p>¿Qué evidencia nos permitiría distinguir cómo trabaja cada equipo?</p><div class="fuente">Tesis, capítulo 1, Research Gap y Problem Statement. La comparación entre equipos es hipotética. </div></aside></article><article id="p9"><div class="layout"><div class="preview"><div class="page" lang="en"><div class="tool">
+  <div class="toolname">
+    <h2>EGAD</h2>
+    <p>A Research Workbench<br>for Studying CI Practices</p>
+  </div>
+  <div class="parts">
+    <div><h3>Domain model</h3><p>Identify which checks a team configured in each version of its pipeline.</p></div>
+    <div><h3>Custom views</h3><p>Inspect who changed a check, when they changed it and what they edited.</p></div>
+    <div><h3>Live narratives</h3><p>Let another researcher revisit the question, run the analysis and inspect the evidence.</p></div>
+  </div>
+</div>
+    <footer><span>SANER 2022 · MSR 2023 · IWST 2023</span><b>9</b></footer></div></div>
+    <p class="compose"><b>Composición</b> A la izquierda, el papel de EGAD en la investigación. A la derecha, las tres capacidades que permiten investigar cómo los desarrolladores configuran y revisan sus verificaciones.</p></div>
+    <aside><h2><small>09</small>Instrumento de investigación</h2><p>Una primera forma de acercarnos a estas prácticas fue estudiar las decisiones que los equipos dejan registradas al configurar sus verificaciones. En un estudio exploratorio examinamos manualmente 222 commits de diez repositorios y distinguimos once tipos de cambios. Para interpretar cada uno tuvimos que reconstruir su contexto. Una instrucción nueva podía añadir una comprobación o ayudar a investigar por qué fallaba otra.</p><p>Desarrollamos EGAD para facilitar esa reconstrucción. Si quiero saber cómo un equipo fue ajustando sus verificaciones, puedo relacionar cada versión del pipeline con el commit correspondiente y examinar las instrucciones que cambiaron. Puedo además dejar ese recorrido en un cuaderno que otro investigador puede ejecutar y explorar.</p><p>Esto nos permite estudiar cómo se configuró la automatización. ¿Qué otras evidencias hacen falta para entender su uso?</p><div class="fuente">Tesis, §2.2.3–2.2.4, tabla 2.5, §3.1.2 y §3.2.4. Las cifras corresponden al estudio manual previo a EGAD. <a href="https://bergel.eu/MyPapers/Vale22a-GitHubActionWorkflows.pdf" target="_blank" rel="noopener">SANER 2022</a> · <a href="https://pavt.github.io/assets/pdfs/EGAD-A-Moldable-Tool-for-GitHub-Action-Analysis-MSR-2023.pdf" target="_blank" rel="noopener">MSR 2023</a> · <a href="https://ceur-ws.org/Vol-3627/paper02.pdf" target="_blank" rel="noopener">IWST 2023</a></div></aside></article><article id="p10"><div class="layout"><div class="preview"><div class="page" lang="en"><div class="model">
+  <h2>What Can We Learn About CI Practices?</h2>
+
+  <table><thead><tr><th>Activity</th><th>Research question</th><th>Evidence</th></tr></thead><tbody>
+    <tr><th scope="row">Verification</th><td>Which checks should a change trigger?</td><td>Pipeline triggers and commands</td></tr>
+    <tr><th scope="row">Maintenance</th><td>Who changed those checks, and when?</td><td>Commit history and code changes</td></tr>
+    <tr><th scope="row">Diagnosis</th><td>What information did a failed check produce?</td><td>Run results, error messages and logs</td></tr>
+    <tr><th scope="row">Component reuse</th><td>What risks might a component introduce?</td><td>Component dependencies and known vulnerabilities</td></tr>
+  </tbody></table>
+</div>
+    <footer><span></span><b>10</b></footer></div></div>
+    <p class="compose"><b>Composición</b> Cada fila se lee de izquierda a derecha. Primero, una actividad del equipo. Después, una pregunta concreta. Al final, la evidencia necesaria para responderla. El alcance de la tabla es el de la tesis completa.</p></div>
+    <aside><h2><small>10</small>De las prácticas a la evidencia</h2><p>La pregunta que queremos responder determina qué evidencia necesitamos. Para saber qué debería comprobarse cuando llega un cambio, podemos leer las reglas y los comandos que el equipo configuró. Si queremos saber quién los modificó y cuándo, necesitamos comparar versiones y consultar el historial.</p><p>Para reconstruir un fallo concreto necesitamos los resultados y los registros de esa ejecución. Y si un equipo está evaluando un componente externo, podemos examinar sus dependencias para identificar riesgos antes de incorporarlo.</p><p>Hay una distinción importante. Los registros muestran la información que el equipo tenía disponible. Para saber cómo la interpretó un desarrollador, también necesitamos conocer su perspectiva. Veamos hasta dónde podemos llegar con una especificación y su historial.</p><div class="fuente">Tesis, capítulo 1, Thesis Statement y Thesis Overview. EGAD aborda las especificaciones y su historial. La ejecución y el riesgo de los componentes se estudian en los capítulos 4 y 5. </div></aside></article><article id="p11"><div class="layout"><div class="preview"><div class="page" lang="en"><div class="case">
+  <div class="codearea">
+    <p class="meta">Rich <span>/</span> <code>pythonpackage.yml</code> <span>·</span> 25 Dec 2019</p>
+    <div class="compare">
+      <div><div class="time">12:37:28</div><p>Typecheck with mypy</p><code>make typecheck</code></div>
+      <div><div class="time">12:39:21</div><p>Typecheck with mypy</p><code><mark>#</mark> make typecheck</code></div>
+    </div>
+  </div>
+  <div class="low">
+    <h2>Was the Type<br>Check Enabled?</h2>
+    <div><p>Counting step names would classify both versions alike. Only the first instructs this step to <strong>check types</strong>.</p>
+    <p>To establish whether the check ran on a specific change, we would need the run log.</p></div>
+  </div>
+</div>
+    <footer><span>MSR 2023</span><b>11</b></footer></div></div>
+    <p class="compose"><b>Composición</b> Dos versiones de Rich, con el mismo nombre de paso y el comando alineado. Se destaca el signo #. La pregunta dirige la atención a la comprobación que el equipo tenía habilitada.</p></div>
+    <aside><h2><small>11</small>Interpretación de la evidencia</h2><p>Supongamos que queremos saber si el equipo de Rich verificaba automáticamente los tipos de datos al recibir un cambio. ¿Qué contaríamos como evidencia?</p><p>Con EGAD podemos recuperar dos versiones consecutivas. En ambas aparece un paso llamado «Typecheck with mypy». Si buscáramos ese nombre, concluiríamos que la comprobación seguía habilitada. Pero en la segunda versión el desarrollador añadió el símbolo «#» delante del comando. El paso sigue instalando la herramienta y deja de pedirle que compruebe los tipos.</p><p>Podemos afirmar que el desarrollador desactivó esa comprobación en ese paso. Para determinar si llegó a ejecutarse en un cambio concreto tendríamos que consultar el registro de la ejecución. Esta distinción importa aún más cuando comparamos proyectos.</p><div class="fuente">Tesis, §3.1.3, figuras 3.5 y 3.6, pp. 60–61. Grupo 1, commits 3 y 4 de Rich. La pregunta sobre la medición es una lectura metodológica del caso. <a href="https://pavt.github.io/assets/pdfs/EGAD-A-Moldable-Tool-for-GitHub-Action-Analysis-MSR-2023.pdf" target="_blank" rel="noopener">MSR 2023</a></div></aside></article><article id="p12"><div class="layout"><div class="preview"><div class="page" lang="en"><div class="scale">
+  <div class="question">
+    <h2>Comparing CI Practices<br>Across Projects</h2>
+    <p>How do developers adjust what they check?</p>
+    <p>Across <strong>50 repositories</strong>, we looked for successive edits by the same developer, then inspected what changed.</p>
+  </div>
+  <div class="examples">
+    <div><h3>Disabling a check</h3><p>In Rich, a developer commented out the command that checked types.</p></div>
+    <div><h3>Adjusting a check’s scope</h3><p>In OpenBBTerminal, a developer changed which words the spell checker ignored.</p></div>
+  </div>
+</div>
+    <footer><span>MSR 2023</span><b>12</b></footer></div></div>
+    <p class="compose"><b>Composición</b> A la izquierda, el criterio común de exploración. A la derecha, dos decisiones distintas sobre qué verificar. La pregunta final abre el bloque de mantenimiento.</p></div>
+    <aside><h2><small>12</small>Comparación entre proyectos</h2><p>Para estudiar cómo ajustan los equipos sus verificaciones, extendimos la exploración a los historiales de cincuenta repositorios. Las ediciones consecutivas de una misma persona nos ayudaron a localizar casos que merecían una revisión más detenida.</p><p>En Rich vimos que se desactivó una comprobación. En OpenBBTerminal, el corrector ortográfico siguió habilitado y se modificó la lista de palabras que debía ignorar. Un mismo patrón de edición nos llevó a dos decisiones distintas. Para compararlas, necesitamos identificar qué efecto tuvo cada cambio sobre la verificación configurada.</p><p>Esto nos lleva a la primera pregunta sobre el trabajo que exige sostener estas prácticas. Cuando evoluciona el software, ¿con qué frecuencia tienen que adaptar los equipos sus verificaciones y qué tareas de mantenimiento explican esos cambios?</p><div class="fuente">Tesis, §3.1.3, figuras 3.5–3.7. Los casos ilustran el método de exploración. La muestra de 50 repositorios no proporciona una estimación de frecuencia. <a href="https://pavt.github.io/assets/pdfs/EGAD-A-Moldable-Tool-for-GitHub-Action-Analysis-MSR-2023.pdf" target="_blank" rel="noopener">MSR 2023</a></div></aside></article><p style="margin:0 0 2em"><a href="anterior/fundamentos.html">Consultar la versión anterior</a></p></main><script>const read=document.getElementById("read");
+read.onclick=()=>{let node=[...document.querySelectorAll("article")].find(el=>el.getBoundingClientRect().bottom>innerHeight*.28);
+const active=document.body.classList.toggle("reading");read.setAttribute("aria-pressed",String(active));read.textContent=active?"Ver diseño":"Solo guion";if(node)node.scrollIntoView({block:"start"});};</script></body></html>
